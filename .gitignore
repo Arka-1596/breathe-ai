@@ -1,0 +1,34 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Development files
+.vscode/
+.idea/
+.pytest_cache/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Large media
+*.mp4
+*.mov
+*.zip
+*.rar
+
+# Temporary files
+*.log
+*.tmp
+
+# One-time upgrade script
+upgrade_breathe.py
